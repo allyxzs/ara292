@@ -1,0 +1,15 @@
+{
+  "name": "ara292-encontros-presenciais",
+  "version": "1.0.0",
+  "description": "Transformar conexões online em encontros reais, com checklist de segurança do primeiro encontro. Local e privado.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
